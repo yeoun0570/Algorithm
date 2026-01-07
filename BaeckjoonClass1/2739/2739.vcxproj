@@ -21,10 +21,9 @@
   <PropertyGroup Label="Globals">
     <VCProjectVersion>18.0</VCProjectVersion>
     <Keyword>Win32Proj</Keyword>
-    <ProjectGuid>{6791038d-3cc2-4069-a2a6-844991f203c8}</ProjectGuid>
-    <RootNamespace>Class1</RootNamespace>
+    <ProjectGuid>{c14380a7-79f6-4c6e-81dd-c222ea608ba3}</ProjectGuid>
+    <RootNamespace>My2739</RootNamespace>
     <WindowsTargetPlatformVersion>10.0</WindowsTargetPlatformVersion>
-    <ProjectName>2739</ProjectName>
   </PropertyGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
   <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|Win32'" Label="Configuration">

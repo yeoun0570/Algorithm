@@ -9,7 +9,7 @@ int main()
 	cin >> num;
 
 	for (int i = 1; i <= 9; i++) {
-		cout << num << " * " << i  << " = " << num * i << endl;
+		cout << num << " * " << i << " = " << num * i << endl;
 	}
 
 }
